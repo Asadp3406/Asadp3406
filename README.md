@@ -1,33 +1,61 @@
-# Hi, I'm Asad Pathan 👋
+<h1 align="center">Hi 👋, I'm Asad Pathan</h1>
 
-Computer Engineering student with a strong interest in Machine Learning and Data Science. I enjoy building things — from ML models to full-stack web apps.
+<h3 align="center">🎓 Computer Engineering Student &nbsp;|&nbsp; 🤖 ML Enthusiast &nbsp;|&nbsp; 🔍 Data Science Explorer</h3>
 
----
-
-### 🛠 Skills & Tools
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+<br/>
 
 ---
 
-### 📊 GitHub Stats
+### 🚀 About Me :
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Asadp3406&show_icons=true&theme=default&hide_border=true&count_private=true" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Asadp3406&layout=compact&theme=default&hide_border=true" height="150"/>
+- 🧠 Passionate about **Machine Learning** and building intelligent systems
+- 📊 Love working with data — from cleaning datasets to deploying models
+- 🌐 Also build full-stack web apps on the side
+- 📝 I write about tech & learning on **[Medium](https://medium.com/@ashhh3406)**
+- 💡 Always curious, always building
+
+---
+
+### 🛠 Skills & Tech Stack :
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn,pytorch,js,react,java,django,git,github,html,css,nodejs,mysql&perline=7" />
 </p>
 
 ---
 
-### 🔗 Connect with me
+### 📊 GitHub Stats :
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/asad-pathan-73061628a/)
-[![Medium](https://img.shields.io/badge/Medium-000000?style=flat&logo=medium&logoColor=white)](https://medium.com/@ashhh3406)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Asadp3406&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="160"/>
+  &nbsp;&nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Asadp3406&layout=compact&theme=tokyonight&hide_border=true" height="160"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Asadp3406&theme=tokyonight&hide_border=true" height="160"/>
+</p>
+
+---
+
+### 🔗 Connect with me :
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/asad-pathan-73061628a/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  &nbsp;
+  <a href="https://medium.com/@ashhh3406" target="_blank">
+    <img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white"/>
+  </a>
+  &nbsp;
+  <a href="https://github.com/Asadp3406" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Asadp3406&color=blueviolet&style=flat-square&label=Profile+Views"/>
+</p>
